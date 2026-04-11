@@ -1,5 +1,3 @@
-import BusInfoPanel from '../components/BusInfoPanel';
-
 function StudentHomePage() {
   return (
     <div className="student-page">
@@ -10,7 +8,7 @@ function StudentHomePage() {
         </div>
         <select className="route-filter">
           <option value="">All Routes</option>
-          <option value="route1">Route A -  school park to SUB</option>
+          <option value="route1">Route A - School Park to SUB</option>
           <option value="route2">Route B - Hostel to Faculty</option>
           <option value="route3">Route C - Campus Loop</option>
         </select>
@@ -31,13 +29,6 @@ function StudentHomePage() {
           <h3>Interactive campus map</h3>
           <p>Live bus positions and route paths will appear here.</p>
         </div>
-        <BusInfoPanel
-          routeName="Route A - School Park to SUB"
-          status="Arriving"
-          location="Near Lecture Hall"
-          lastUpdated="2 mins ago"
-          onClose={() => alert('closed')}
-        />
       </div>
     </div>
   );
